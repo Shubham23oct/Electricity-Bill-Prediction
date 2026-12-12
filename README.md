@@ -34,11 +34,11 @@ NumPy| Numerical calculations (if used)
 
 ## 📂 Project Structure
 
-Electricity-Bill-Prediction/
-│
-├── app.py
-├── requirements.txt
-└── README.md
+ Electricity-Bill-Prediction/
+ │
+ ├── app.py
+ ├── requirements.txt
+ └── README.md
 
 ## ⚙️ Installation and Setup
 
