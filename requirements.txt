@@ -1,4 +1,5 @@
-streamlit
-pandas
-matplotlib
-numpy
+## Library     ## Purpose
+ streamlit      Web application
+ pandas         Data handling
+ matplotlib     Graphs and visualization
+ numpy          Numerical calculations
