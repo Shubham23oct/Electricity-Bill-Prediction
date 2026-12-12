@@ -1,6 +1,6 @@
 # Electricity Bill Prediction System
 
-##📌 Project Overview
+## 📌 Project Overview
 
 The Electricity Bill Prediction System is a Python and Streamlit-based web application designed to help users estimate their electricity bills based on their electricity consumption.
 
