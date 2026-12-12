@@ -8,7 +8,7 @@ The application provides an easy-to-use interface for predicting electricity exp
 
 The main purpose of this project is to make electricity bill estimation easier and help users understand and manage their electricity consumption.
 
-🎯 Project Objectives
+## 🎯 Project Objectives
 
 - Predict estimated electricity bills.
 - Calculate electricity charges based on consumption and applicable tariffs.
@@ -16,7 +16,7 @@ The main purpose of this project is to make electricity bill estimation easier a
 - Help users understand their electricity expenses.
 - Estimate potential savings through better electricity management.
 
-✨ Key Features
+## ✨ Key Features
 
 - Electricity Bill Prediction: Estimate electricity expenses.
 - Tariff Calculation: Calculate electricity charges.
@@ -24,7 +24,7 @@ The main purpose of this project is to make electricity bill estimation easier a
 - Savings Estimation: Estimate possible savings.
 - Interactive Interface: Simple and user-friendly Streamlit application.
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 Technology| Purpose
 Python| Application development
@@ -32,7 +32,7 @@ Streamlit| Web application interface
 Pandas| Data handling (if used)
 NumPy| Numerical calculations (if used)
 
-📂 Project Structure
+## 📂 Project Structure
 
 Electricity-Bill-Prediction/
 │
@@ -40,7 +40,7 @@ Electricity-Bill-Prediction/
 ├── requirements.txt
 └── README.md
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
 
 Step 1: Clone the repository
 
@@ -54,7 +54,7 @@ Step 3: Install dependencies
 
 pip install -r requirements.txt
 
-▶️ Run the Application
+## ▶️ Run the Application
 
 Execute the following command:
 
@@ -62,7 +62,7 @@ streamlit run app.py
 
 The application will open in your web browser.
 
-🔍 How the Application Works
+## 🔍 How the Application Works
 
 1. Open the Electricity Bill Prediction application.
 2. Enter the required electricity consumption details.
@@ -72,7 +72,7 @@ The application will open in your web browser.
 
 The exact inputs and calculation process depend on the implementation in app.py.
 
-🚀 Future Enhancements
+## 🚀 Future Enhancements
 
 - Add graphical analysis of monthly electricity consumption.
 - Improve prediction accuracy.
@@ -80,12 +80,12 @@ The exact inputs and calculation process depend on the implementation in app.py.
 - Provide electricity-saving recommendations.
 - Add downloadable electricity bill reports.
 
-👨‍💻 Author
+## 👨‍💻 Author
 
-Shubham Partole
+Er.Shubham Partole.
 
 GitHub: https://github.com/Shubham23oct
 
-📄 License
+## 📄 License
 
 This project is developed for educational and learning purposes.
