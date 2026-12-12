@@ -8,6 +8,12 @@ The application provides an easy-to-use interface for predicting electricity exp
 
 The main purpose of this project is to make electricity bill estimation easier and help users understand and manage their electricity consumption.
 
+## 🌐 Live Demo
+
+Try the application here:
+
+[Electricity Bill Predictor](https://electricity-bill-prediction-y72zpbkdzjha7rte5etrhm.streamlit.app/)
+
 ## 🎯 Project Objectives
 
 - Predict estimated electricity bills.
